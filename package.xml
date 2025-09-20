@@ -1,0 +1,11 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>ros2_java_executor</name>
+  <version>0.1.0</version>
+  <description>Unified Java Executor for ROS 2</description>
+  <maintainer email="you@example.com">Your Name</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>rcljava</exec_depend>
+</package>
